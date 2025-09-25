@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulador de Login</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Simulador de Login</h1>
+  </header>
+
+  <main>
+    <form id="loginForm" onsubmit="return false;">
+      <label for="username">Usuario:</label><br>
+      <input type="text" id="username" name="username"><br><br>
+
+      <label for="password">Contraseña:</label><br>
+      <input type="password" id="password" name="password"><br>
+
+      <!-- Mensaje dinámico -->
+      <div id="mensaje" class="mensaje"></div>
+
+      <button id="loginBtn" type="button">Iniciar sesión</button>
+    </form>
+
+    <div id="usuarioActivo" class="usuario-activo"></div>
+  </main>
+
+  <script src="js/login.js"></script>
+</body>
+</html>

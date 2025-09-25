@@ -1,0 +1,153 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4f8;
+  color: #333;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header centrado */
+header {
+  width: 100%;
+  background-color: #4a90e2;
+  padding: 1.5rem 0;
+  text-align: center;
+  color: white;
+  font-weight: 700;
+  font-size: 2rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Sección con descripción */
+.descripcion {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 2rem;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  text-align: center;
+  color: #555;
+}
+
+/* Main para centrar el form */
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+/* Formulario centrado y con estilo */
+form {
+  background-color: white;
+  padding: 2rem 3rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  width: 320px;
+}
+
+label {
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 0.5rem 0.7rem;
+  margin-top: 0.3rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+button {
+  margin-top: 1.5rem;
+  width: 100%;
+  padding: 0.7rem;
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+button:hover:not(:disabled) {
+  background-color: #357ABD;
+}
+
+button:disabled {
+  background-color: #a0bde9;
+  cursor: not-allowed;
+}
+
+/* Mensajes */
+.mensaje {
+  margin: 0.5rem 0;
+  font-size: 0.95rem;
+  text-align: center;
+  font-weight: 600;
+  width: 100%;
+  display: block;
+}
+
+.mensaje.error {
+  color: #d9534f;
+}
+
+.mensaje.exito {
+  color: #28a745;
+}
+
+.usuario-activo {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 1rem;
+  color: #333;
+}
+
+/* Diseño responsivo */
+@media (max-width: 480px) {
+  body {
+    padding: 0 1rem;
+  }
+
+  .descripcion {
+    font-size: 1rem;
+    max-width: 100%;
+    padding: 0 1rem;
+  }
+
+  form {
+    width: 100%;
+    padding: 1.5rem 1.5rem;
+  }
+
+  button {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+  .descripcion {
+    max-width: 90%;
+    font-size: 1.05rem;
+    padding: 0 1.5rem;
+  }
+
+  form {
+    width: 400px;
+  }
+}
